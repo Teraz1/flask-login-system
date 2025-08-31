@@ -6,7 +6,7 @@ app = Flask(__name__)
 app.secret_key = "examplekey"
 
 # Fernet encryption key (for token encryption)
-FERNET_KEY = b'yiOv1N4OuwRcUycre8L6bPTChPvNw9V7_Qztyh1ktbQ='
+FERNET_KEY = "your token"
 cipher = Fernet(FERNET_KEY)
 
 def sha256_hash(value):
